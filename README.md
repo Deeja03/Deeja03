@@ -7,12 +7,12 @@ I specialize in building scalable data pipelines, designing data models, and del
 
 ---
 
-## 🧩 **About Me**
-- 🔹 Experienced in **Azure Data Engineering**, **Power BI**, and **Data Warehousing**
-- 🔹 Strong expertise in **SQL**, **Python**, and **ETL Development**
-- 🔹 Skilled in **Data Modeling**, **Cloud Architecture**, and **Predictive Analytics**
-- 🔹 Passionate about **turning data into strategy** and **mentoring junior analysts**
-- 🌍 Based in Calgary, Alberta, Canada 🇨🇦  
+##  **About Me**
+-  Experienced in **Azure Data Engineering**, **Power BI**, and **Data Warehousing**
+-  Strong expertise in **SQL**, **Python**, and **ETL Development**
+-  Skilled in **Data Modeling**, **Cloud Architecture**, and **Predictive Analytics**
+- Passionate about **turning data into strategy** and **mentoring junior analysts**
+-  Based in Calgary, Alberta, Canada 🇨🇦  
 
 ---
 
@@ -30,7 +30,7 @@ I specialize in building scalable data pipelines, designing data models, and del
 
 ---
 
-## 📂 **Highlighted Projects**
+##  **Highlighted Projects**
 
 ### 🔸 [Azure Data Pipeline for Financial Reporting](https://github.com/yourusername/azure-financial-pipeline)
 **Tech Stack:** Azure Data Factory, SQL, Power BI  
