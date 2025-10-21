@@ -2,7 +2,7 @@
 
 **Data Engineer | Azure | Power BI | SQL | Data Analytics**
 
-I'm a detail-oriented and results-driven Data Engineer with over 10 years of experience in data analytics, ETL development, and cloud data solutions.  
+I'm a detail-oriented and results-driven Data Engineer with over 7 years of experience in data analytics, ETL development, and cloud data solutions.  
 I specialize in building scalable data pipelines, designing data models, and delivering actionable business insights using modern data platforms.
 
 ---
